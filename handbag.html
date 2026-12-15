@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AFFU BAGS & POUCHES</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,sans-serif;background:#faf8f4;color:#172544}
+header{background:#101b35;padding:20px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{font:700 25px 'Playfair Display';color:#dfbd78}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:13px}
+nav a:hover{color:#dfbd78}
+.hero{min-height:460px;background:linear-gradient(90deg,#101b35e8,#101b3540),url('https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=1400') center/cover;display:flex;align-items:center;padding:70px 8%;color:white}
+.hero-content{max-width:550px}
+.hero h1{font:700 51px 'Playfair Display';color:#dfbd78}
+.hero p{line-height:1.9;margin:20px 0}
+.btn{display:inline-block;background:#dfbd78;color:#101b35;padding:13px 25px;text-decoration:none;border-radius:5px;font-weight:600}
+section{padding:65px 7%}
+.heading{text-align:center;margin-bottom:35px}
+.heading h2{font:700 36px 'Playfair Display';color:#101b35}
+.heading p{color:#777;margin-top:10px}
+.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.category{background:#101b35;color:#dfbd78;text-align:center;padding:27px 10px;border-radius:8px}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.card{background:white;border-radius:10px;overflow:hidden;box-shadow:0 5px 20px #0001;transition:.3s}
+.card:hover{transform:translateY(-7px)}
+.card img{width:100%;height:270px;object-fit:cover}
+.details{padding:20px}
+.details h3{font:600 21px 'Playfair Display'}
+.details p{font-size:13px;color:#777;margin:10px 0}
+.price{color:#a77d2e;font-weight:700;font-size:19px}
+.order{display:block;text-align:center;background:#101b35;color:white;text-decoration:none;padding:12px;margin-top:15px;border-radius:5px}
+.order:hover{background:#bd964c}
+.banner{background:#101b35;color:white;text-align:center;padding:50px 20px}
+.banner h2{font:700 35px 'Playfair Display';color:#dfbd78;margin-bottom:10px}
+.about{text-align:center;max-width:750px;margin:auto;color:#777;line-height:2}
+footer{background:#080f20;color:white;text-align:center;padding:35px 15px}
+footer h2{color:#dfbd78;font:700 28px 'Playfair Display'}
+footer p{font-size:13px;margin:10px}
+@media(max-width:800px){.products{grid-template-columns:repeat(2,1fr)}.categories{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:550px){header{justify-content:center}nav{justify-content:center;gap:13px}.products,.categories{grid-template-columns:1fr}.hero h1{font-size:38px}.hero{min-height:390px;padding:50px 6%}section{padding:50px 5%}.heading h2{font-size:29px}.card img{height:300px}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">✦ AFFU BAGS</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#categories">Categories</a>
+<a href="#products">Products</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div class="hero-content">
+<h1>Carry Your Style With AFFU</h1>
+<p>Discover beautiful handbags, elegant pouches and fashionable accessories for every occasion.</p>
+<a href="#products" class="btn">Explore Collection →</a>
+</div>
+</section>
+
+<section id="categories">
+<div class="heading">
+<h2>Our Collections</h2>
+<p>Beautiful accessories for every occasion</p>
+</div>
+<div class="categories">
+<div class="category">Handbags</div>
+<div class="category">Sling Bags</div>
+<div class="category">Shoulder Bags</div>
+<div class="category">Tote Bags</div>
+<div class="category">Cosmetic Pouches</div>
+<div class="category">Wallets</div>
+</div>
+</section>
+
+<section id="products">
+<div class="heading">
+<h2>Featured Products</h2>
+<p>Discover our stylish accessories</p>
+</div>
+
+<div class="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=700" alt="Handbag">
+<div class="details">
+<h3>Luxury Handbag</h3>
+<p>Elegant handbag for everyday fashion.</p>
+<div class="price">₹1,499</div>
+<a class="order" href="https://wa.me/91YOURNUMBER?text=I%20want%20Handbag">Order Now</a>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=700" alt="Shoulder Bag">
+<div class="details">
+<h3>Classic Shoulder Bag</h3>
+<p>Stylish shoulder bag with a classic look.</p>
+<div class="price">₹1,199</div>
+<a class="order" href="https://wa.me/91YOURNUMBER?text=I%20want%20Shoulder%20Bag">Order Now</a>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=700" alt="Sling Bag">
+<div class="details">
+<h3>Premium Sling Bag</h3>
+<p>Beautiful compact bag for outings.</p>
+<div class="price">₹899</div>
+<a class="order" href="https://wa.me/91YOURNUMBER?text=I%20want%20Sling%20Bag">Order Now</a>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?w=700" alt="Tote Bag">
+<div class="details">
+<h3>Fashion Tote Bag</h3>
+<p>Spacious and stylish everyday bag.</p>
+<div class="price">₹999</div>
+<a class="order" href="https://wa.me/91YOURNUMBER?text=I%20want%20Tote%20Bag">Order Now</a>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?w=700" alt="Pouch">
+<div class="details">
+<h3>Cosmetic Pouch</h3>
+<p>Keep your beauty essentials organised.</p>
+<div class="price">₹399</div>
+<a class="order" href="https://wa.me/91YOURNUMBER?text=I%20want%20Cosmetic%20Pouch">Order Now</a>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1627123424574-724758594e93?w=700" alt="Wallet">
+<div class="details">
+<h3>Elegant Wallet</h3>
+<p>Compact and fashionable wallet.</p>
+<div class="price">₹499</div>
+<a class="order" href="https://wa.me/91YOURNUMBER?text=I%20want%20Wallet">Order Now</a>
+</div></div>
+
+</div>
+</section>
+
+<section class="banner">
+<h2>Style Is In Every Detail</h2>
+<p>Beautiful bags. Elegant accessories. Your unique style.</p>
+</section>
+
+<section id="about">
+<div class="heading"><h2>About AFFU BAGS</h2></div>
+<p class="about">AFFU BAGS & POUCHES brings together fashionable handbags, sling bags, wallets and pouches. Explore our accessories collection and contact us for product details and availability.</p>
+</section>
+
+<footer id="contact">
+<h2>✦ AFFU BAGS & POUCHES</h2>
+<p>Carry Your Style, Express Your Beauty.</p>
+<p>WhatsApp: +91 YOUR NUMBER</p>
+<p>© 2026 AFFU BAGS. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
